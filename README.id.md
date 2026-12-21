@@ -6,7 +6,40 @@ Buat video promosi wisata dengan 43 adegan dalam 30 detik. Contoh Sumatera Utara
 
 ![Matahari terbenam, lalu bulan terbit di atas danau](references/dusk.gif)
 
-Pilih [tutorial Muse dan Grok Bot](#tutorial-muse-dan-grok-bot) untuk membuat gambar atau klip lewat peramban. Untuk mencoba contoh lengkap, ikuti langkah instalasi di bawah. Setelah dependensi terpasang, contoh bisa dirender secara luring tanpa kunci API.
+## Buat video tanpa Codex
+
+**Perintah singkat jika percakapan bisa membuka GitHub**
+
+```text
+Ikuti panduan di https://github.com/ahmadaryanto/tourisment-promotion-template/blob/main/README.id.md#buat-video-tanpa-codex lalu tanyakan destinasi saya. Gunakan fitur media yang tersedia untuk membuat dan melampirkan video wisata 30 detik tanpa Codex atau terminal.
+```
+
+**Perintah lengkap yang bisa dipakai tanpa akses GitHub**
+
+Buka [Muse](https://muse.ai/) atau [Grok](https://grok.com/), salin seluruh teks dalam kotak di bawah, lalu kirim di percakapan baru. Tautan GitHub sudah ada di dalamnya. Saat ditanya, cukup jawab dengan nama tujuan, misalnya **Labuan Bajo, Indonesia**. Anda tidak perlu memasang aplikasi tambahan atau mengubah teksnya.
+
+```text
+Buatkan saya video promosi wisata orisinal berdurasi 30 detik. Jika saya belum menyebutkan destinasi, tanyakan satu hal saja, “Kota atau daerah mana yang ingin Anda tampilkan?” Tunggu jawaban saya, lalu mulai buat videonya.
+
+Gunakan proyek GitHub ini sebagai acuan visual:
+https://github.com/ahmadaryanto/tourisment-promotion-template
+
+Jika bisa membuka tautannya, lihat references/storyboard.jpg dan references/dusk.gif untuk memahami komposisi dan gerakannya. Jika tidak bisa, ikuti arahan di bawah. Gunakan fitur pembuatan gambar dan video yang tersedia di percakapan ini. Jangan minta saya memasang Codex, mengunduh repositori, atau menjalankan perintah di terminal.
+
+Ikuti preferensi yang saya berikan. Jika tidak ada, gunakan format mendatar 16:9, 1080p, 30 fps. Pilih tempat, kuliner, dan tradisi yang benar-benar khas daerah tujuan. Buat adegan baru. Jaga kamera tetap stabil. Saat berganti adegan, sejajarkan bentuk lengkung seperti atap, tepi mangkuk, dan matahari.
+
+0–5 detik: Buka dengan panorama destinasi saat fajar. Perlihatkan perubahan cahaya.
+5–12 detik: Tampilkan dua tempat khas daerah tersebut dengan gerakan alami.
+12–19 detik: Sorot dari dekat makanan khas dan kerajinan atau alat musik setempat. Gerakkan detail kecil seperti uap yang mengepul atau senar yang bergetar.
+19–25 detik: Perlihatkan perjalanan melintasi bentang alam. Biarkan perahu, kendaraan, atau awan bergerak melintasi layar.
+25–30 detik: Tampilkan matahari terbenam, lalu satu bulan terbit dari balik cakrawala. Munculkan pantulannya perlahan. Tahan nama destinasi selama dua detik terakhir.
+
+Tambahkan judul singkat yang mudah dibaca dalam bahasa Indonesia atau bahasa pilihan saya. Gunakan musik orisinal atau berizin dan selaraskan suara lokal dengan gerakan yang terlihat. Jika saya memberikan musik, gunakan musik itu. Saat menyerahkan hasil, beri tahu saya adegan mana yang berupa ilustrasi AI.
+
+Jika bisa, buat dan lampirkan video MP4 yang sudah selesai. Jika belum bisa menyatukannya, berikan klip atau gambar yang bisa dibuat, lengkap dengan nomor urut dan waktu penyuntingan. Jika hanya bisa membalas dengan teks, berikan satu perintah pembuatan gambar dan satu perintah animasi siap salin untuk setiap adegan, beserta judul dan petunjuk suara. Jelaskan hasil yang benar-benar sudah dibuat.
+```
+
+Kemampuan menghasilkan MP4 bergantung pada fitur yang tersedia di percakapan Anda. Jika mendapat gambar atau klip terpisah, ikuti [tutorial Muse dan Grok Bot](#tutorial-muse-dan-grok-bot).
 
 ## Pasang di Codex
 

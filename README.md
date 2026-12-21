@@ -6,7 +6,40 @@ A Codex skill and local 4K renderer for tourism films. The North Sumatra example
 
 ![Animated sunset and moonrise excerpt](references/dusk.gif)
 
-[Create images and video with Muse or Grok Bot](#create-images-and-video-with-muse-or-grok-bot) or run the included example offline.
+## Make your video without Codex
+
+**Quick prompt for chats that can open GitHub**
+
+```text
+Use https://github.com/ahmadaryanto/tourisment-promotion-template#make-your-video-without-codex as your creative brief. Ask me for a destination, then use your media tools to make and attach my 30-second tourism video. No Codex or terminal.
+```
+
+**Full prompt that also works without GitHub access**
+
+Open [Muse](https://muse.ai/) or [Grok](https://grok.com/), copy the entire block below and send it in a new chat. The GitHub link is already included. Reply with a destination such as **Labuan Bajo, Indonesia**. No installation or prompt editing required.
+
+```text
+Make me an original 30-second tourism video. If I haven't named a destination, ask me only “Which city or region should we feature?” Wait for my reply, then start creating the video.
+
+Use this GitHub project as a visual reference:
+https://github.com/ahmadaryanto/tourisment-promotion-template
+
+If you can open it, look at references/storyboard.jpg and references/dusk.gif for composition and motion. If you can't, use the brief below. Work with your own image and video tools. Don't ask me to install Codex, clone the repository or run commands.
+
+Follow any preferences I give you. Otherwise use landscape 16:9, 1080p, 30 fps. Choose accurate local landmarks, food and traditions for my destination. Create fresh scenes. Keep the camera steady and match curved shapes across cuts, like a roofline, a bowl rim and the sun.
+
+0–5s: Open on the destination at dawn. Let the light change.
+5–12s: Show two distinctive local sights with natural movement.
+12–19s: Show a local dish and a craft or instrument close up. Animate the details, like rising steam or a vibrating string.
+19–25s: Show a journey through the landscape. Let a boat, vehicle or clouds move through the frame.
+25–30s: Show the sun setting, then a single moon rising behind the horizon. Fade its reflection in. Hold the destination name for the final two seconds.
+
+Add short, readable titles in English or my preferred language. Use original or cleared music and sync local sounds to visible actions. Use my music if supplied. Describe generated scenes as AI illustrations in the delivery note.
+
+Generate and attach the finished MP4 if you can. If you can't assemble it, provide the numbered clips or stills you can create, plus exact edit timings. If you can only respond in text, give me one ready-to-paste image prompt and one animation prompt per shot, with titles and sound cues. Tell me what you actually produced.
+```
+
+A finished MP4 depends on the tools available in your chat. For separate images or clips, see the [Muse and Grok Bot walkthrough](#create-images-and-video-with-muse-or-grok-bot).
 
 ## Use with Codex
 
