@@ -4,6 +4,8 @@
 
 A Codex skill and local 4K renderer for tourism films. The North Sumatra example spans 43 shots in 30 seconds. Curved match cuts connect rooflines, food, musical instruments, sunset and moonrise.
 
+[Optional ElevenLabs sound effects](#optional-elevenlabs-sound-effects)
+
 ![Animated sunset and moonrise excerpt](references/dusk.gif)
 
 ## Make your video without Codex
@@ -121,3 +123,36 @@ node scripts/render.cjs video projects/medan out/noodles.mp4 601 642
 | INILAH | 822 | 854 | 33 frames |
 
 Check the result once with sound and once frame by frame. If you changed the timeline, use `a` through `b - 1` from your own `shots.json`. The example runs for 900 frames. AI-generated scenes are illustrations. Check local details before publishing.
+
+## Optional ElevenLabs sound effects
+
+The example already includes music and effects. Skip this section to keep that mix. To request an alternate soundtrack from Muse or Grok Bot, add this to your prompt.
+
+> Keep the original film and music. Make a separate version with ElevenLabs sound effects. Show me the cue list and wait for my approval before spending credits. If you cannot access ElevenLabs, give me the sound prompts, start times and lengths so I can generate them myself.
+
+### Without Codex or an API key
+
+1. Open [ElevenLabs Sound Effects](https://elevenlabs.io/sound-effects). Generate one effect at a time and save your favorite take. The example times below are for the full North Sumatra film.
+2. In a video editor, lock the original music, add the effect on another audio track and align the first audible impact with the action. Lower any overlapping effect. For a clip with a quiet lead-in, trim the silence first.
+3. Fade the tail, check the next cut and export under a new name. Generated sounds are illustrative, not field recordings.
+
+| Shot ID | Start | Length | Sound prompt |
+|---|---:|---:|---|
+| 35 · Warkop | 17.30 s | 1.37 s | Close pour of black coffee into a glass, bubbles and a delicate clink, no music. |
+| 38 · Sipiso-Piso | 23.20 s | 1.47 s | Powerful waterfall striking rocks, steady low roar and fine spray, no voices. |
+| 41 · Inilah | 27.40 s | 1.10 s | Soft lakeside ripples and distant crickets, no music. |
+
+### Optional command line
+
+Run from the repository root. The first command previews the cue offline. For the second, save the downloaded effect as `out/falls.mp3` and use the complete `out/film.mp4` from the example. The mixer layers one cue over the existing audio at reduced gain, trims it to the shot, and copies the picture into a new file. It does not remove existing effects. For a replacement mix use the [separate stems](references/rendering.md#sound).
+
+```sh
+node scripts/elevenlabs.cjs plan assets/sumatra 38
+node scripts/elevenlabs.cjs mix assets/sumatra 38 out/falls.mp3 out/film.mp4 out/film-elevenlabs.mp4
+```
+
+To generate the MP3 through the [ElevenLabs API](https://elevenlabs.io/docs/api-reference/text-to-sound-effects/convert) instead of downloading it manually, run the following **before mixing**. This makes one paid generation request. Set `ELEVENLABS_API_KEY` in your private environment. Never paste it into chat or commit it. Set `SFX_PROMPT` to customize the prompt. Only the prompt and generation settings go to ElevenLabs. Use a fresh filename for each take.
+
+```sh
+node scripts/elevenlabs.cjs generate assets/sumatra 38 out/falls.mp3 --spend-credits
+```

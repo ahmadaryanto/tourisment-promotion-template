@@ -4,6 +4,8 @@
 
 Buat video promosi wisata dengan 43 adegan dalam 30 detik. Contoh Sumatera Utara menghubungkan lengkung atap, tepi piring, gong, matahari, dan bulan. Potongan terasa menyambung karena bentuk lengkungnya menempati posisi yang serupa di layar.
 
+[Efek suara ElevenLabs opsional](#efek-suara-elevenlabs-opsional)
+
 ![Matahari terbenam, lalu bulan terbit di atas danau](references/dusk.gif)
 
 ## Buat video tanpa Codex
@@ -125,3 +127,36 @@ Penomoran dimulai dari nol. Jika durasi berubah, gunakan nilai `a` hingga `b - 1
 Lihat [pengaturan proyek dan suara](references/rendering.md), [katalog gerakan](references/motion.md), dan [alur kerja Codex](SKILL.md) dalam bahasa Inggris. Saat mengganti gambar, sesuaikan posisi efek seperti titik jatuh kopi, garis air, dan lampu kendaraan. Adegan humor Medan bersifat opsional. Versi publik memakai mesin render mandiri dengan tipografi dan komposisi tersendiri. Gambar AI merupakan ilustrasi. Periksa ketepatan detail daerah sebelum menerbitkan video.
 
 ![Urutan 43 adegan Sumatera Utara](references/storyboard.jpg)
+
+## Efek suara ElevenLabs opsional
+
+Contoh video sudah dilengkapi musik dan efek suara. Lewati bagian ini jika ingin mempertahankan audio asli. Untuk meminta versi alternatif kepada Muse atau Grok Bot, tambahkan kalimat berikut ke perintah Anda.
+
+> Pertahankan video dan musik asli. Buat versi terpisah dengan efek suara ElevenLabs. Tunjukkan daftar efek dan tunggu persetujuan saya sebelum menggunakan kredit. Jika tidak bisa mengakses ElevenLabs, berikan deskripsi suara, waktu mulai, dan durasi setiap efek agar saya bisa membuatnya sendiri.
+
+### Tanpa Codex atau kunci API
+
+1. Buka [ElevenLabs Sound Effects](https://elevenlabs.io/sound-effects). Buat satu efek setiap kali, lalu simpan hasil pilihan Anda. Waktu berikut mengacu pada film Sumatera Utara versi lengkap.
+2. Di editor video, kunci jalur musik asli. Tempatkan efek di jalur audio terpisah. Selaraskan bunyi pertama dengan gerakan di layar. Kecilkan efek lama yang bertumpuk dan potong bagian hening di awal klip jika perlu.
+3. Redupkan suara menjelang akhir adegan, periksa perpindahan ke adegan berikutnya, lalu ekspor dengan nama baru. Efek buatan AI merupakan ilustrasi suara, bukan rekaman langsung di lokasi.
+
+| ID adegan | Mulai | Durasi | Deskripsi suara |
+|---|---:|---:|---|
+| 35 · Warkop | 17,30 dtk | 1,37 dtk | Kopi hitam dituang ke gelas dari dekat, terdengar gelembung dan denting lembut, tanpa musik. |
+| 38 · Sipiso-Piso | 23,20 dtk | 1,47 dtk | Air terjun deras menghantam bebatuan, gemuruh rendah dan percikan halus, tanpa suara orang. |
+| 41 · Inilah | 27,40 dtk | 1,10 dtk | Riak danau yang tenang dan suara jangkrik dari kejauhan, tanpa musik. |
+
+### Pilihan lewat terminal
+
+Jalankan dari folder utama repositori. Perintah pertama menampilkan rencana efek secara luring. Untuk perintah kedua, simpan hasil unduhan sebagai `out/falls.mp3` dan gunakan film lengkap `out/film.mp4` dari contoh. Skrip menambahkan satu efek dengan volume yang dikecilkan, membatasi durasinya sesuai adegan, lalu menyalin gambar ke berkas baru. Efek lama tetap terdengar. Untuk menggantinya, gunakan [jalur audio terpisah](references/rendering.md#sound).
+
+```sh
+node scripts/elevenlabs.cjs plan assets/sumatra 38
+node scripts/elevenlabs.cjs mix assets/sumatra 38 out/falls.mp3 out/film.mp4 out/film-elevenlabs.mp4
+```
+
+Jika ingin membuat MP3 lewat [API ElevenLabs](https://elevenlabs.io/docs/api-reference/text-to-sound-effects/convert), jalankan perintah berikut **sebelum mencampur audio** sebagai alternatif unduhan manual. Perintah ini menggunakan kredit untuk satu permintaan. Atur `ELEVENLABS_API_KEY` sebagai variabel lingkungan pribadi. Jangan kirim kunci ke percakapan atau simpan di GitHub. Gunakan `SFX_PROMPT` untuk mengganti deskripsi suara. Hanya deskripsi dan pengaturan pembuatan suara yang dikirim ke ElevenLabs. Pilih nama berkas baru setiap kali mencoba.
+
+```sh
+node scripts/elevenlabs.cjs generate assets/sumatra 38 out/falls.mp3 --spend-credits
+```
