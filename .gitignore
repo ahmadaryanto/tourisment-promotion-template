@@ -1,0 +1,8 @@
+node_modules/
+out/
+projects/
+*.mp4
+.env*
+*.log
+.DS_Store
+Thumbs.db

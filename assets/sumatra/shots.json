@@ -1,0 +1,859 @@
+[
+  {
+    "title": "SUMATERA UTARA",
+    "sub": "NORTH SUMATRA · INDONESIA",
+    "fx": [
+      "matahari",
+      "mist",
+      "birds"
+    ],
+    "img": "01",
+    "desc": "Lake Toba at dawn",
+    "n": 1,
+    "a": 0,
+    "b": 41,
+    "kind": "nature",
+    "atur": {
+      "matahari": [
+        0.079,
+        0.43,
+        0.096,
+        0.372,
+        47
+      ],
+      "mistY": 0.52
+    },
+    "big": 1,
+    "ty": 0
+  },
+  {
+    "title": "MASJID RAYA AL-MASHUN",
+    "sub": "MEDAN · GRAND MOSQUE",
+    "fx": [
+      "birds",
+      "sweep"
+    ],
+    "img": "02",
+    "desc": "distant symmetrical white and mint green Masjid Raya Al Mashun of Medan with black central dome and two smaller side domes, against smooth pink sky",
+    "n": 2,
+    "a": 41,
+    "b": 73,
+    "kind": "arch",
+    "atur": {
+      "sapu": [
+        0.5,
+        1,
+        0.54,
+        0.55
+      ]
+    },
+    "ty": -140
+  },
+  {
+    "title": "ISTANA MAIMUN",
+    "sub": "DELI SULTANATE · MEDAN",
+    "fx": [
+      "glow",
+      "sparkle"
+    ],
+    "img": "03",
+    "desc": "Maimun Palace Medan yellow and green Malay palace horseshoe arches and gold trim viewed through a large dark Moorish arch that frames palace like a window",
+    "n": 3,
+    "a": 73,
+    "b": 103,
+    "kind": "arch",
+    "atur": {
+      "glow": [
+        0.5,
+        0.66
+      ]
+    },
+    "ty": -40
+  },
+  {
+    "title": "ATAP IJUK",
+    "sub": "PALM FIBRE THATCH",
+    "fx": [],
+    "img": "04",
+    "desc": "Rain-wet closeup dome of tightly bundled black ijuk palm fibre thatch bound with rattan, cool stormy green sky",
+    "n": 4,
+    "a": 103,
+    "b": 117,
+    "kind": "nature",
+    "atur": {
+      "punggung": [
+        0.45,
+        0.31
+      ]
+    },
+    "ty": 0,
+    "motion": "rain"
+  },
+  {
+    "title": "TETES HUJAN",
+    "sub": "RAINDROP",
+    "fx": [],
+    "img": "05",
+    "desc": "Inverted shot: dripping wet dark fibrous roof eave across TOP half hanging down to center point over blurred green jungle in bottom half",
+    "n": 5,
+    "a": 117,
+    "b": 123,
+    "kind": "nature",
+    "atur": {
+      "tetes": [
+        0.503,
+        0.608
+      ]
+    },
+    "ty": 1230,
+    "tx": 0,
+    "motion": "droplet"
+  },
+  {
+    "title": "BUKIT LAWANG",
+    "sub": "LANGKAT · FOREST BRIDGE",
+    "fx": [
+      "mist",
+      "birds"
+    ],
+    "img": "06",
+    "desc": "North Sumatra Bukit Lawang narrow wooden hanging footbridge spanning lush green rainforest river horizontally, side view slight downward arc with hanging cables and mist",
+    "n": 6,
+    "a": 123,
+    "b": 146,
+    "kind": "arch",
+    "atur": {
+      "mistY": 0.8
+    },
+    "ty": 0
+  },
+  {
+    "title": "DANAU TOBA",
+    "sub": "LAKE TOBA · FERRY",
+    "fx": [
+      "ripple",
+      "mist"
+    ],
+    "img": "07",
+    "desc": "Blue hour Lake Toba ferry crossing. White two deck small Indonesian ferry red trim, centered low on blue lake, wave wake, distant mountainous caldera, beautiful purple cloud sky",
+    "n": 7,
+    "a": 146,
+    "b": 164,
+    "kind": "arch",
+    "atur": {
+      "air": 0.82,
+      "mistY": 0.51
+    },
+    "lock": 1,
+    "ty": 0
+  },
+  {
+    "title": "ANYAMAN BAMBU",
+    "sub": "WOVEN BAMBOO",
+    "fx": [
+      "sweep",
+      "dust"
+    ],
+    "img": "08",
+    "desc": "macro of tightly woven golden bamboo basket dome on deep petrol blue",
+    "n": 8,
+    "a": 164,
+    "b": 180,
+    "kind": "macro",
+    "atur": {
+      "sapu": [
+        0.5,
+        1,
+        0.54,
+        0.55
+      ]
+    },
+    "ty": 0
+  },
+  {
+    "title": "SALAK",
+    "sub": "SNAKE FRUIT",
+    "fx": [
+      "sparkle",
+      "sweep"
+    ],
+    "img": "09",
+    "desc": "Macro of golden brown snake skin salak fruit glossy overlapping scales on oxblood",
+    "n": 9,
+    "a": 180,
+    "b": 197,
+    "kind": "macro",
+    "atur": {
+      "sapu": [
+        0.5,
+        1,
+        0.54,
+        0.55
+      ]
+    },
+    "ty": 0
+  },
+  {
+    "title": "DURIAN",
+    "sub": "THORNY HUSK",
+    "fx": [
+      "sweep",
+      "putar"
+    ],
+    "img": "10",
+    "desc": "macro green and gold spiked durian rind on forest green",
+    "n": 10,
+    "a": 197,
+    "b": 215,
+    "kind": "macro",
+    "atur": {
+      "sapu": [
+        0.5,
+        1,
+        0.54,
+        0.55
+      ]
+    },
+    "ty": 0
+  },
+  {
+    "title": "DAGING DURIAN",
+    "sub": "GOLDEN FLESH",
+    "fx": [
+      "glow",
+      "sparkle"
+    ],
+    "img": "11",
+    "desc": "Smooth luscious pale yellow durian pulp lobes inside cream white split shell on plum",
+    "n": 11,
+    "a": 215,
+    "b": 230,
+    "kind": "macro",
+    "atur": {
+      "glow": [
+        0.47,
+        0.67
+      ]
+    },
+    "ty": 0
+  },
+  {
+    "title": "BIKA AMBON",
+    "sub": "MEDAN · HONEYCOMB CAKE",
+    "fx": [
+      "remah",
+      "steam"
+    ],
+    "img": "12",
+    "desc": "Bika Ambon Medan close up a single big yellow cake with curved caramelized brown crust over bright honeycomb vertically aerated crumb on jade background",
+    "n": 12,
+    "a": 230,
+    "b": 247,
+    "kind": "macro",
+    "atur": {},
+    "ty": 0
+  },
+  {
+    "title": "KOPI",
+    "sub": "BLACK COFFEE",
+    "fx": [
+      "steam"
+    ],
+    "img": "13",
+    "desc": "Black coffee inside glossy white enamel cup with warm golden micro crema fine bubbles, seen across arched rim, dark walnut background, no steam",
+    "n": 13,
+    "a": 247,
+    "b": 265,
+    "kind": "macro",
+    "atur": {},
+    "ty": 0,
+    "motion": "coffee"
+  },
+  {
+    "title": "BIJI KOPI",
+    "sub": "ROASTED BEANS",
+    "fx": [
+      "sweep",
+      "dust"
+    ],
+    "img": "14",
+    "desc": "Large heap roasted dark coffee beans glowing rim light on cool teal",
+    "n": 14,
+    "a": 265,
+    "b": 275,
+    "kind": "macro",
+    "atur": {
+      "sapu": [
+        0.5,
+        1,
+        0.54,
+        0.55
+      ]
+    },
+    "ty": 0
+  },
+  {
+    "title": "BUAH KOPI",
+    "sub": "COFFEE CHERRIES",
+    "fx": [
+      "bayang",
+      "sparkle"
+    ],
+    "img": "15",
+    "desc": "Macro mound glossy ripe red coffee cherries with green leaves against dark green",
+    "n": 15,
+    "a": 275,
+    "b": 287,
+    "kind": "macro",
+    "atur": {},
+    "ty": 0
+  },
+  {
+    "title": "EMBUN",
+    "sub": "MORNING DEW",
+    "fx": [
+      "sparkle",
+      "sweep"
+    ],
+    "img": "16",
+    "desc": "extreme close up morning dew bead on curving green coffee leaf on dark emerald",
+    "n": 16,
+    "a": 287,
+    "b": 296,
+    "kind": "macro",
+    "atur": {
+      "sapu": [
+        0.5,
+        1,
+        0.54,
+        0.55
+      ]
+    },
+    "ty": 0
+  },
+  {
+    "title": "SULIM",
+    "sub": "BAMBOO FLUTE",
+    "fx": [
+      "sweep",
+      "dust"
+    ],
+    "img": "17",
+    "desc": "Macro of horizontal honey colored bamboo flute sulim six finger holes, close on curved top surface against dark maroon",
+    "n": 17,
+    "a": 296,
+    "b": 309,
+    "kind": "macro",
+    "atur": {
+      "sapu": [
+        0.5,
+        1,
+        0.54,
+        0.55
+      ]
+    },
+    "ty": 0
+  },
+  {
+    "title": "HASAPI",
+    "sub": "TWO-STRINGED LUTE",
+    "fx": [
+      "getar",
+      "sweep"
+    ],
+    "img": "18",
+    "desc": "macro polished rich dark wooden boat shaped Toba Batak hasapi lute soundboard with only TWO fine parallel brass strings and a low wood bridge, detailed wood grain, teal background",
+    "n": 18,
+    "a": 309,
+    "b": 323,
+    "kind": "macro",
+    "atur": {
+      "sapu": [
+        0.5,
+        1,
+        0.54,
+        0.55
+      ]
+    },
+    "ty": 0
+  },
+  {
+    "title": "GENDANG",
+    "sub": "DRUMHEAD",
+    "fx": [
+      "getar",
+      "dust"
+    ],
+    "img": "19",
+    "desc": "macro rounded tightly laced warm tan rawhide drum head seen at low angle, reddish brown drum with rawhide lashings behind, deep navy background",
+    "n": 19,
+    "a": 323,
+    "b": 333,
+    "kind": "macro",
+    "atur": {},
+    "ty": 0
+  },
+  {
+    "title": "BENANG",
+    "sub": "DYED YARN",
+    "fx": [
+      "sweep",
+      "dust"
+    ],
+    "img": "20",
+    "desc": "Macro of a curved spool of crimson hand spun threads against warm black",
+    "n": 20,
+    "a": 333,
+    "b": 345,
+    "kind": "macro",
+    "atur": {
+      "sapu": [
+        0.5,
+        1,
+        0.54,
+        0.55
+      ]
+    },
+    "ty": 0
+  },
+  {
+    "title": "TENUN",
+    "sub": "WARP THREADS",
+    "fx": [
+      "getar",
+      "sweep"
+    ],
+    "img": "22",
+    "desc": "macro white warp threads going over a rounded dark wooden hand loom beam, ochre background",
+    "n": 21,
+    "a": 345,
+    "b": 355,
+    "kind": "macro",
+    "atur": {
+      "sapu": [
+        0.5,
+        1,
+        0.54,
+        0.55
+      ]
+    },
+    "ty": 0
+  },
+  {
+    "title": "ULOS",
+    "sub": "BATAK · WOVEN CLOTH",
+    "fx": [
+      "sweep"
+    ],
+    "img": "21",
+    "desc": "macro Batak Toba ulos textile draped over low mound, long narrow maroon and black stripes interrupted by tiny cream ikat chevrons, dark petrol background",
+    "n": 22,
+    "a": 355,
+    "b": 364,
+    "kind": "macro",
+    "atur": {
+      "sapu": [
+        0.5,
+        1,
+        0.54,
+        0.55
+      ]
+    },
+    "ty": 0
+  },
+  {
+    "title": "GORGA",
+    "sub": "BATAK · WOODCARVING",
+    "fx": [
+      "sweep",
+      "dust"
+    ],
+    "img": "24",
+    "desc": "macro Toba Batak red white black painted gorga wood carvings over dome, teal background",
+    "n": 23,
+    "a": 364,
+    "b": 377,
+    "kind": "macro",
+    "atur": {
+      "sapu": [
+        0.5,
+        1,
+        0.54,
+        0.55
+      ]
+    },
+    "ty": 0
+  },
+  {
+    "title": "RUMAH BATAK",
+    "sub": "TOBA · TRADITIONAL HOUSES",
+    "fx": [
+      "birds",
+      "mist"
+    ],
+    "img": "25",
+    "desc": "Traditional Toba Batak village on Lake Toba, several authentic tall boat-shaped sharply swept concave thatched saddle roofs wooden stilt houses clustered in center on arched gentle green hill, warm dusk sky",
+    "n": 24,
+    "a": 377,
+    "b": 386,
+    "kind": "arch",
+    "atur": {
+      "mistY": 0.76
+    },
+    "ty": -160
+  },
+  {
+    "title": "SIDAMANIK",
+    "sub": "SIMALUNGUN · TEA GARDENS",
+    "fx": [
+      "mist"
+    ],
+    "img": "26",
+    "desc": "rolling tea plantation of Sidamanik rows of tea bushes curving around a centered smooth hill, pastel sky",
+    "n": 25,
+    "a": 386,
+    "b": 393,
+    "kind": "nature",
+    "atur": {
+      "mistY": 0.46
+    },
+    "ty": 0
+  },
+  {
+    "title": "PUCUK TEH",
+    "sub": "TEA LEAVES",
+    "fx": [
+      "bayang",
+      "sparkle"
+    ],
+    "img": "27",
+    "desc": "close on single sunlit bright green fresh tea sprout curving over a lush tea hedge, dark green",
+    "n": 26,
+    "a": 393,
+    "b": 403,
+    "kind": "nature",
+    "atur": {},
+    "ty": -172
+  },
+  {
+    "title": "TEH",
+    "sub": "FRESHLY BREWED",
+    "fx": [
+      "steam"
+    ],
+    "img": "28",
+    "desc": "macro looking low across surface of amber steeped tea, delicate transparent glass curving rim on rich midnight blue",
+    "n": 27,
+    "a": 403,
+    "b": 412,
+    "kind": "macro",
+    "atur": {},
+    "ty": 0
+  },
+  {
+    "title": "OMBAK NIAS",
+    "sub": "NIAS · BREAKING WAVE",
+    "fx": [],
+    "img": "29",
+    "desc": "sparkling turquoise translucent wave rising with a smooth arch on Nias island coast pale blue open sky",
+    "n": 28,
+    "a": 412,
+    "b": 421,
+    "kind": "nature",
+    "atur": {
+      "puncak": 0.53
+    },
+    "ty": 0,
+    "motion": "wave"
+  },
+  {
+    "title": "LAGUNDRI",
+    "sub": "SOUTH NIAS · SURF",
+    "fx": [],
+    "img": "30",
+    "desc": "a perfect hollow turquoise barrel wave framing Nias tropical palm beach from inside wave tunnel",
+    "n": 29,
+    "a": 421,
+    "b": 431,
+    "kind": "nature",
+    "atur": {
+      "puncak": 0.21
+    },
+    "ty": 110,
+    "motion": "barrel"
+  },
+  {
+    "title": "PESISIR NIAS",
+    "sub": "INDIAN OCEAN",
+    "fx": [],
+    "img": "31",
+    "desc": "high view golden sand crescent beach Nias fringed dense palm forest with blue Indian ocean horizon at dusk",
+    "n": 30,
+    "a": 431,
+    "b": 437,
+    "kind": "nature",
+    "atur": {
+      "air": 0.72
+    },
+    "ty": 0,
+    "motion": "shore"
+  },
+  {
+    "title": "SIBAYAK",
+    "sub": "KARO · VOLCANO",
+    "fx": [
+      "mist"
+    ],
+    "img": "32",
+    "desc": "Mount Sibayak rocky jagged dark ridgeline centered summit with sulfur fumarole smoke, blue dawn",
+    "n": 31,
+    "a": 437,
+    "b": 446,
+    "kind": "nature",
+    "atur": {
+      "mistY": 0.66
+    },
+    "ty": 0
+  },
+  {
+    "title": "BERASTAGI",
+    "sub": "KARO HIGHLANDS",
+    "fx": [
+      "mist"
+    ],
+    "img": "33",
+    "desc": "green and gold vegetable fields curving across rounded hill in Berastagi, misty ridges",
+    "n": 32,
+    "a": 446,
+    "b": 454,
+    "kind": "nature",
+    "atur": {
+      "mistY": 0.66
+    },
+    "ty": 0
+  },
+  {
+    "title": "MEDAN",
+    "sub": "CITY LIGHTS",
+    "fx": [
+      "sparkle",
+      "glow"
+    ],
+    "img": "34",
+    "desc": "Medan skyline city at blue hour glowing streetlights, tall modern towers in middle, low aerial approach",
+    "n": 33,
+    "a": 454,
+    "b": 463,
+    "kind": "arch",
+    "atur": {
+      "glow": [
+        0.54,
+        0.74
+      ]
+    },
+    "ty": 0
+  },
+  {
+    "n": 34,
+    "a": 463,
+    "b": 519,
+    "title": "ANGKOT",
+    "sub": "MEDAN · CITY MINIBUS",
+    "kind": "arch",
+    "img": "bus",
+    "fx": [],
+    "ty": -140,
+    "lock": false,
+    "atur": {
+      "flashes": [
+        [
+          9,
+          17
+        ],
+        [
+          22,
+          31
+        ],
+        [
+          46,
+          54
+        ]
+      ]
+    },
+    "motion": "headlights"
+  },
+  {
+    "n": 35,
+    "a": 519,
+    "b": 560,
+    "img": "warkop",
+    "title": "WARKOP",
+    "sub": "COFFEE STALL",
+    "kind": "macro",
+    "ty": -226,
+    "fx": [
+      "steam"
+    ],
+    "atur": {
+      "steamX": 0.49,
+      "steamY": 0.71
+    },
+    "motion": "coffeePour",
+    "action": "warkopact"
+  },
+  {
+    "n": 36,
+    "a": 560,
+    "b": 601,
+    "img": "lontong",
+    "title": "LONTONG MEDAN",
+    "sub": "RICE CAKES IN COCONUT CURRY",
+    "kind": "macro",
+    "ty": -226,
+    "fx": [
+      "steam"
+    ],
+    "atur": {},
+    "motion": "curryPour",
+    "action": "lontongact"
+  },
+  {
+    "n": 43,
+    "a": 601,
+    "b": 642,
+    "img": "gomakact",
+    "title": "MIE GOMAK",
+    "sub": "BATAK NOODLES",
+    "kind": "macro",
+    "ty": -226,
+    "fx": [
+      "steam"
+    ],
+    "atur": {},
+    "motion": "steam"
+  },
+  {
+    "n": 37,
+    "a": 642,
+    "b": 696,
+    "title": "PANDAI NYOLONG BESI",
+    "sub": "IN BROAD DAYLIGHT",
+    "kind": "arch",
+    "img": "thief",
+    "fx": [],
+    "ty": -254,
+    "lock": false,
+    "atur": {},
+    "reverse": true,
+    "zoom": 0.095
+  },
+  {
+    "title": "SIPISO-PISO",
+    "sub": "KARO · WATERFALL",
+    "fx": [
+      "mist"
+    ],
+    "img": "35",
+    "desc": "Sipiso piso North Sumatra tall SINGLE very thin vertical white waterfall dropping from flat rim of high green cliffs at center, canyon spray",
+    "n": 38,
+    "a": 696,
+    "b": 740,
+    "kind": "nature",
+    "atur": {
+      "puncak": 0.96,
+      "mistY": 0.93
+    },
+    "ty": 0,
+    "motion": "waterfall"
+  },
+  {
+    "title": "OGUNG",
+    "sub": "BATAK · GONG",
+    "fx": [
+      "getar",
+      "sweep"
+    ],
+    "img": "36",
+    "desc": "macro convex polished bronze raised boss at center of a traditional dark bronze gong with concentric rings, raking golden rimlight, red background",
+    "n": 39,
+    "a": 740,
+    "b": 781,
+    "kind": "macro",
+    "atur": {
+      "sapu": [
+        0.5,
+        1,
+        0.54,
+        0.55
+      ]
+    },
+    "ty": 0
+  },
+  {
+    "title": "SENJA",
+    "sub": "DUSK",
+    "fx": [
+      "ripple"
+    ],
+    "img": "39",
+    "desc": "enormous perfect glowing orange sun half set, round arch rising from a dark horizon over rippled sea, saturated vermilion sky",
+    "n": 40,
+    "a": 781,
+    "b": 822,
+    "kind": "nature",
+    "atur": {
+      "air": 0.88
+    },
+    "ty": 0,
+    "lock": true,
+    "motion": "sunset"
+  },
+  {
+    "title": "INILAH",
+    "sub": "THIS IS",
+    "fx": [
+      "ripple",
+      "mist"
+    ],
+    "img": "37",
+    "desc": "widescreen indigo twilight over caldera lake only a single small island in middle and moonlit reflection, lots of empty space",
+    "n": 41,
+    "a": 822,
+    "b": 855,
+    "kind": "nature",
+    "atur": {
+      "air": 0.76,
+      "mistY": 0.65
+    },
+    "ty": -35,
+    "lock": true,
+    "motion": "moonrise"
+  },
+  {
+    "title": "SUMATERA UTARA",
+    "sub": "NORTH SUMATRA · INDONESIA",
+    "fx": [
+      "matahari",
+      "mist",
+      "birds"
+    ],
+    "img": "01",
+    "desc": "Lake Toba at dawn",
+    "n": 42,
+    "a": 855,
+    "b": 900,
+    "kind": "nature",
+    "atur": {
+      "matahari": [
+        0.096,
+        0.372,
+        0.12,
+        0.29,
+        47
+      ],
+      "mistY": 0.51
+    },
+    "big": 1,
+    "ty": 0
+  }
+]

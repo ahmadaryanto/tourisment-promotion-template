@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tourisment Promotion Template"
+  short_description: "Animate tourism films with curved cuts and synced sound"
+  default_prompt: "Use $tourisment-promotion-template to make a destination film with curved match cuts, animated local details, and a sunset followed by a moonrise."
