@@ -2,9 +2,11 @@
 
 [English](README.md) · **Bahasa Indonesia**
 
-Buat video promosi wisata dengan 43 adegan dalam 30 detik. Contoh Sumatera Utara menghubungkan lengkung atap, tepi piring, gong, matahari, dan bulan. Potongan terasa menyambung karena bentuk lengkungnya menempati posisi yang serupa di layar.
+Buat video promosi wisata dengan 43 adegan dalam 60 detik. Contoh Sumatera Utara menghubungkan lengkung atap, tepi piring, gong, matahari, dan bulan. Potongan terasa menyambung karena bentuk lengkungnya menempati posisi yang serupa di layar.
 
 [Efek suara ElevenLabs opsional](#efek-suara-elevenlabs-opsional)
+
+**Durasi baca otomatis.** Setiap adegan tampil minimal 1,1 detik. Teks panjang mendapat waktu tambahan dan adegan berikutnya bergeser otomatis. Jalankan `node scripts/render.cjs check` untuk melihat waktu terbaru. Gunakan `minFrames` pada adegan untuk menambah waktu. Tambahkan `--fixed` ke perintah render dan ElevenLabs hanya jika durasi asli wajib dipertahankan. [Cara kerja](references/rendering.md#automatic-reading-time).
 
 ![Matahari terbenam, lalu bulan terbit di atas danau](references/dusk.gif)
 
@@ -13,7 +15,7 @@ Buat video promosi wisata dengan 43 adegan dalam 30 detik. Contoh Sumatera Utara
 **Perintah singkat jika percakapan bisa membuka GitHub**
 
 ```text
-Ikuti panduan di https://github.com/ahmadaryanto/tourisment-promotion-template/blob/main/README.id.md#buat-video-tanpa-codex lalu tanyakan destinasi saya. Gunakan fitur media yang tersedia untuk membuat dan melampirkan video wisata 30 detik tanpa Codex atau terminal.
+Ikuti panduan di https://github.com/ahmadaryanto/tourisment-promotion-template/blob/main/README.id.md#buat-video-tanpa-codex lalu tanyakan destinasi saya. Gunakan fitur media yang tersedia untuk membuat dan melampirkan video wisata tanpa Codex atau terminal. Perpanjang durasi agar kedua baris judul setiap adegan sempat dibaca.
 ```
 
 **Perintah lengkap yang bisa dipakai tanpa akses GitHub**
@@ -21,7 +23,7 @@ Ikuti panduan di https://github.com/ahmadaryanto/tourisment-promotion-template/b
 Buka [Muse](https://muse.ai/) atau [Grok](https://grok.com/), salin seluruh teks dalam kotak di bawah, lalu kirim di percakapan baru. Tautan GitHub sudah ada di dalamnya. Saat ditanya, cukup jawab dengan nama tujuan, misalnya **Labuan Bajo, Indonesia**. Anda tidak perlu memasang aplikasi tambahan atau mengubah teksnya.
 
 ```text
-Buatkan saya video promosi wisata orisinal berdurasi 30 detik. Jika saya belum menyebutkan destinasi, tanyakan satu hal saja, “Kota atau daerah mana yang ingin Anda tampilkan?” Tunggu jawaban saya, lalu mulai buat videonya.
+Buatkan saya video promosi wisata orisinal. Gunakan rencana 30 detik di bawah sebagai titik awal. Tampilkan tiap adegan minimal 1,1 detik dan beri waktu lebih untuk teks panjang. Perpanjang video dan sesuaikan waktu efek suara bila perlu. Jika saya belum menyebutkan destinasi, tanyakan satu hal saja, “Kota atau daerah mana yang ingin Anda tampilkan?” Tunggu jawaban saya, lalu mulai buat videonya.
 
 Gunakan proyek GitHub ini sebagai acuan visual:
 https://github.com/ahmadaryanto/tourisment-promotion-template
@@ -55,7 +57,7 @@ npm ci --ignore-scripts
 
 Jika sudah terpasang, langsung masuk ke folder skill dengan perintah `cd` di atas. Buka ulang Codex agar skill terbaca, lalu coba permintaan berikut.
 
-> Gunakan $tourisment-promotion-template untuk membuat video wisata Sumatera Barat berdurasi 30 detik. Sambungkan lengkung atap rumah gadang dengan tepi mangkuk. Animasikan uap makanan. Tutup dengan matahari terbenam, lalu bulan terbit. Pertahankan musik saya.
+> Gunakan $tourisment-promotion-template untuk membuat video wisata Sumatera Barat dengan durasi otomatis sesuai panjang teks. Sambungkan lengkung atap rumah gadang dengan tepi mangkuk. Animasikan uap makanan. Tutup dengan matahari terbenam, lalu bulan terbit. Pertahankan musik saya.
 
 ## Coba video Sumatera Utara
 
@@ -64,7 +66,7 @@ Jalankan dari folder utama repositori. Urutannya adalah memeriksa daftar adegan,
 ```sh
 node scripts/render.cjs check
 node scripts/render.cjs sheet assets/sumatra out/board.jpg
-node scripts/render.cjs video assets/sumatra out/preview.mp4 781 855
+node scripts/render.cjs video assets/sumatra out/preview.mp4 1681 1755
 node scripts/render.cjs video assets/sumatra out/film.mp4
 ```
 
@@ -109,18 +111,18 @@ Buat dua klip terpisah. Untuk klip pertama, lampirkan [gambar senja](assets/suma
 ```sh
 node -e "require('fs').cpSync('assets/sumatra','projects/medan',{recursive:true,force:false,errorOnExist:true})"
 node scripts/render.cjs check projects/medan
-node scripts/render.cjs video projects/medan out/noodles.mp4 601 642
+node scripts/render.cjs video projects/medan out/noodles.mp4 1501 1542
 ```
 
 **Jika hasilnya MP4**, buka film yang sudah dirender di editor video dengan pengaturan 30 fps. Renderer bawaan hanya membaca gambar PNG. Kunci audio film, matikan suara klip baru, lalu letakkan klip di jalur video di atas film sesuai tabel. Tambahkan kembali judul dua baris di atas klip. Sesuaikan kecepatan hingga gerakan selesai tepat sebelum adegan berikutnya. Sejajarkan lengkungan antarklip dan hindari efek uap atau bulan ganda.
 
 | Adegan | Bingkai awal | Bingkai terakhir yang tampil | Durasi |
 |---|---:|---:|---:|
-| MIE GOMAK | 601 | 641 | 41 bingkai |
-| SENJA | 781 | 821 | 41 bingkai |
-| INILAH | 822 | 854 | 33 bingkai |
+| MIE GOMAK | 1501 | 1541 | 41 bingkai |
+| SENJA | 1681 | 1721 | 41 bingkai |
+| INILAH | 1722 | 1754 | 33 bingkai |
 
-Penomoran dimulai dari nol. Jika durasi berubah, gunakan nilai `a` hingga `b - 1` di `shots.json`. Putar video dengan suara, lalu periksa setiap pergantian adegan bingkai demi bingkai. Contoh lengkap berdurasi 900 bingkai.
+Penomoran dimulai dari nol. Jika durasi berubah, gunakan nilai start hingga stop dikurangi satu dari hasil perintah check. Putar video dengan suara, lalu periksa setiap pergantian adegan bingkai demi bingkai. Contoh lengkap berdurasi 1.800 bingkai.
 
 ## Penyesuaian dan sumber
 
@@ -142,9 +144,9 @@ Contoh video sudah dilengkapi musik dan efek suara. Lewati bagian ini jika ingin
 
 | ID adegan | Mulai | Durasi | Deskripsi suara |
 |---|---:|---:|---|
-| 35 · Warkop | 17,30 dtk | 1,37 dtk | Kopi hitam dituang ke gelas dari dekat, terdengar gelembung dan denting lembut, tanpa musik. |
-| 38 · Sipiso-Piso | 23,20 dtk | 1,47 dtk | Air terjun deras menghantam bebatuan, gemuruh rendah dan percikan halus, tanpa suara orang. |
-| 41 · Inilah | 27,40 dtk | 1,10 dtk | Riak danau yang tenang dan suara jangkrik dari kejauhan, tanpa musik. |
+| 35 · Warkop | 46,90 dtk | 1,37 dtk | Kopi hitam dituang ke gelas dari dekat, terdengar gelembung dan denting lembut, tanpa musik. |
+| 38 · Sipiso-Piso | 53,20 dtk | 1,47 dtk | Air terjun deras menghantam bebatuan, gemuruh rendah dan percikan halus, tanpa suara orang. |
+| 41 · Inilah | 57,40 dtk | 1,10 dtk | Riak danau yang tenang dan suara jangkrik dari kejauhan, tanpa musik. |
 
 ### Pilihan lewat terminal
 

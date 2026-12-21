@@ -2,9 +2,11 @@
 
 **English** · [Bahasa Indonesia](README.id.md)
 
-A Codex skill and local 4K renderer for tourism films. The North Sumatra example spans 43 shots in 30 seconds. Curved match cuts connect rooflines, food, musical instruments, sunset and moonrise.
+A Codex skill and local 4K renderer for tourism films. The North Sumatra example spans 43 shots in 60 seconds. Curved match cuts connect rooflines, food, musical instruments, sunset and moonrise.
 
 [Optional ElevenLabs sound effects](#optional-elevenlabs-sound-effects)
+
+**Automatic reading time.** Each shot gets at least 1.1 seconds. Longer captions extend the film and shift later cuts automatically. Run `node scripts/render.cjs check` for the current timeline. Set a higher `minFrames` on any shot for extra time. Append `--fixed` to both renderer and ElevenLabs commands only for a locked source timeline. [How timing works](references/rendering.md#automatic-reading-time).
 
 ![Animated sunset and moonrise excerpt](references/dusk.gif)
 
@@ -13,7 +15,7 @@ A Codex skill and local 4K renderer for tourism films. The North Sumatra example
 **Quick prompt for chats that can open GitHub**
 
 ```text
-Use https://github.com/ahmadaryanto/tourisment-promotion-template#make-your-video-without-codex as your creative brief. Ask me for a destination, then use your media tools to make and attach my 30-second tourism video. No Codex or terminal.
+Use https://github.com/ahmadaryanto/tourisment-promotion-template#make-your-video-without-codex as your creative brief. Ask me for a destination, then use your media tools to make and attach my tourism video. Extend the runtime so viewers can read both lines of every title. No Codex or terminal.
 ```
 
 **Full prompt that also works without GitHub access**
@@ -21,7 +23,7 @@ Use https://github.com/ahmadaryanto/tourisment-promotion-template#make-your-vide
 Open [Muse](https://muse.ai/) or [Grok](https://grok.com/), copy the entire block below and send it in a new chat. The GitHub link is already included. Reply with a destination such as **Labuan Bajo, Indonesia**. No installation or prompt editing required.
 
 ```text
-Make me an original 30-second tourism video. If I haven't named a destination, ask me only “Which city or region should we feature?” Wait for my reply, then start creating the video.
+Make me an original tourism video. Treat the 30-second plan below as a starting point. Hold every scene for at least 1.1 seconds, longer for dense captions. Extend the film and move later cues as needed. If I haven't named a destination, ask me only “Which city or region should we feature?” Wait for my reply, then start creating the video.
 
 Use this GitHub project as a visual reference:
 https://github.com/ahmadaryanto/tourisment-promotion-template
@@ -53,7 +55,7 @@ cd ~/.codex/skills/tourisment-promotion-template
 npm ci --ignore-scripts
 ```
 
-> Use $tourisment-promotion-template to create a 30-second tourism film for West Sumatra. Match the curved roofs to a bowl rim, animate steam, and close with a sunset followed by moonrise. Keep my music unchanged.
+> Use $tourisment-promotion-template to create a tourism film with automatic reading time for West Sumatra. Match the curved roofs to a bowl rim, animate steam, and close with a sunset followed by moonrise. Keep my music unchanged.
 
 ## Run the example
 
@@ -62,7 +64,7 @@ Use Node.js 22+, Chrome or Chromium, FFmpeg and FFprobe. The included assets wor
 ```sh
 node scripts/render.cjs check
 node scripts/render.cjs sheet assets/sumatra out/board.jpg
-node scripts/render.cjs video assets/sumatra out/preview.mp4 781 855
+node scripts/render.cjs video assets/sumatra out/preview.mp4 1681 1755
 node scripts/render.cjs video assets/sumatra out/film.mp4
 ```
 
@@ -111,18 +113,18 @@ Make two separate clips. Attach [the sunset image](assets/sumatra/img/39.png) fo
 ```sh
 node -e "require('fs').cpSync('assets/sumatra','projects/medan',{recursive:true,force:false,errorOnExist:true})"
 node scripts/render.cjs check projects/medan
-node scripts/render.cjs video projects/medan out/noodles.mp4 601 642
+node scripts/render.cjs video projects/medan out/noodles.mp4 1501 1542
 ```
 
 **MP4 path** — The renderer reads PNGs. For generated clips, open the rendered film in a 30 fps video editor. Lock its audio, mute the generated clips and overlay them on the frame ranges below. Add the two-line title above each clip. Trim or retime the action to finish inside the range. Align the centers of the arcs across cuts. Avoid adding a second steam or moon effect.
 
 | Shot | First frame | Last frame included | Length |
 |---|---:|---:|---:|
-| MIE GOMAK | 601 | 641 | 41 frames |
-| SENJA | 781 | 821 | 41 frames |
-| INILAH | 822 | 854 | 33 frames |
+| MIE GOMAK | 1501 | 1541 | 41 frames |
+| SENJA | 1681 | 1721 | 41 frames |
+| INILAH | 1722 | 1754 | 33 frames |
 
-Check the result once with sound and once frame by frame. If you changed the timeline, use `a` through `b - 1` from your own `shots.json`. The example runs for 900 frames. AI-generated scenes are illustrations. Check local details before publishing.
+Check the result once with sound and once frame by frame. If you changed the timeline, use start through stop minus one from the check command. The example runs for 1,800 frames. AI-generated scenes are illustrations. Check local details before publishing.
 
 ## Optional ElevenLabs sound effects
 
@@ -138,9 +140,9 @@ The example already includes music and effects. Skip this section to keep that m
 
 | Shot ID | Start | Length | Sound prompt |
 |---|---:|---:|---|
-| 35 · Warkop | 17.30 s | 1.37 s | Close pour of black coffee into a glass, bubbles and a delicate clink, no music. |
-| 38 · Sipiso-Piso | 23.20 s | 1.47 s | Powerful waterfall striking rocks, steady low roar and fine spray, no voices. |
-| 41 · Inilah | 27.40 s | 1.10 s | Soft lakeside ripples and distant crickets, no music. |
+| 35 · Warkop | 46.90 s | 1.37 s | Close pour of black coffee into a glass, bubbles and a delicate clink, no music. |
+| 38 · Sipiso-Piso | 53.20 s | 1.47 s | Powerful waterfall striking rocks, steady low roar and fine spray, no voices. |
+| 41 · Inilah | 57.40 s | 1.10 s | Soft lakeside ripples and distant crickets, no music. |
 
 ### Optional command line
 

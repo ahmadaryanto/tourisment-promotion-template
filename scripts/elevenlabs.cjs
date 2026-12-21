@@ -3,7 +3,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const {execFileSync} = require('node:child_process');
-const [mode, project, id, ...args] = process.argv.slice(2);
+const [mode, project, id, ...args] = process.argv.slice(2).filter(a=>a!=='--fixed');
 const prompts = {
   coffeePour: 'Hot coffee streaming into a glass, bubbly close pour, delicate clink.',
   curryPour: 'Thick broth sloshes from a metal ladle into a ceramic bowl.',
@@ -22,7 +22,7 @@ function duration(file) {
 }
 async function main() {
   check(project && id, 'Use plan PROJECT SHOT, generate PROJECT SHOT NEW.mp3 --spend-credits, or mix PROJECT SHOT CUE VIDEO NEW.mp4');
-  const shots = JSON.parse(fs.readFileSync(path.join(project,'shots.json'),'utf8').replace(/^\uFEFF/,''));
+  const shots=require('./timing.cjs').load(project,{fixed:process.argv.includes('--fixed')});
   const shot = shots.find(s=>s.n===Number(id));
   check(shot && Number.isInteger(shot.a) && shot.b>shot.a,'Invalid shot ID or timing.');
   const start=shot.a/30, length=(shot.b-shot.a)/30;

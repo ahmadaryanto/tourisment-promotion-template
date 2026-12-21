@@ -1,10 +1,10 @@
 #!/usr/bin/env node
 const fs=require('node:fs'),path=require('node:path'),{pathToFileURL}=require('node:url');
 const {spawn,execFileSync}=require('node:child_process');
-const [mode='check',folder='assets/sumatra',out,from,to]=process.argv.slice(2);
+const [mode='check',folder='assets/sumatra',out,from,to]=process.argv.slice(2).filter(a=>a!=='--fixed');
 const root=path.resolve(folder),file=n=>path.join(root,n);
 function requireThat(v,msg){if(!v)throw Error(msg)}
-const shots=JSON.parse(fs.readFileSync(file('shots.json'),'utf8').replace(/^\uFEFF/,''));
+const shots=require('./timing.cjs').load(root,{fixed:process.argv.includes('--fixed')});
 const names='rain droplet coffee wave barrel shore waterfall headlights coffeePour curryPour steam sunset moonrise'.split(' ');
 const layers='steam mist matahari glow birds ripple sweep sparkle bayang dust remah getar putar'.split(' ');
 let total=0;const seen=new Set();
@@ -26,14 +26,17 @@ for(const s of shots){
 requireThat(total>0,'No shots');
 console.log(shots.length+' shots, '+total+' frames, '+(total/30).toFixed(3)+' seconds');
 async function run(){
- if(mode==='check')return;
+ if(mode==='check'){
+  console.table(shots.map(s=>({id:s.n,title:s.title,start:s.a,stop:s.b,seconds:((s.b-s.a)/30).toFixed(2),added:s.b-s.a-(s.sourceB-s.sourceA),short:s.b-s.a<s.readingFrames})));
+  return
+ }
  requireThat(['sheet','video'].includes(mode)&&out,'Use check, sheet PROJECT OUT.jpg [frames] or video PROJECT OUT.mp4 [first stop]');
  requireThat(!fs.existsSync(out),'Choose a new output filename');
  fs.mkdirSync(path.dirname(path.resolve(out)),{recursive:true});
  const chrome=[process.env.CHROME,'/usr/bin/google-chrome','/usr/bin/chromium','/Applications/Google Chrome.app/Contents/MacOS/Google Chrome','C:/Program Files/Google/Chrome/Application/chrome.exe'].find(v=>v&&fs.existsSync(v));
  requireThat(chrome,'Set CHROME to your browser executable');
  const browser=await require('puppeteer-core').launch({executablePath:chrome,args:['--allow-file-access-from-files','--force-color-profile=srgb']});
- let ff;
+ let ff,audio;
  try{
   const page=await browser.newPage();
   await page.goto(pathToFileURL(path.join(__dirname,'comp.html')).href);
@@ -57,11 +60,9 @@ async function run(){
   const start=Number(from??0),stop=Number(to??total),duration=(stop-start)/30;
   requireThat(Number.isInteger(start)&&Number.isInteger(stop)&&start>=0&&stop<=total&&stop>start,'Invalid frame range');
   const args=['-v','error','-n','-f','image2pipe','-framerate','30','-c:v','mjpeg','-i','pipe:0'];
-  if(fs.existsSync(file('mix30.wav'))){
-   const seconds=Number(execFileSync('ffprobe',['-v','error','-show_entries','format=duration','-of','csv=p=0',file('mix30.wav')]));
-   requireThat(Math.abs(seconds-total/30)<.034,'Match the mix duration to the shot list');
-   args.push('-ss',String(start/30),'-t',String(duration),'-i',file('mix30.wav'),'-c:a','aac','-b:a','320k')
-  }else console.warn('No mix30.wav. Rendering silent video.');
+  audio=require('./audio.cjs').prepare(root,shots);
+  if(audio.file)args.push('-ss',String(start/30),'-t',String(duration),'-i',audio.file,'-c:a','aac','-b:a','320k');
+  else console.warn('Rendering silent video.');
   args.push('-vf','scale=in_color_matrix=bt601:in_range=full:out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-preset','veryfast','-crf','15','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-movflags','+faststart',out);
   ff=spawn('ffmpeg',args,{stdio:['pipe','inherit','inherit']});
   const done=new Promise(resolve=>{ff.once('close',resolve);ff.once('error',()=>resolve(-1))});
@@ -73,6 +74,6 @@ async function run(){
    if(f%60===0)console.log(f,'/',stop)
   }
   ff.stdin.end();requireThat(await done===0,'FFmpeg failed');
- }finally{if(ff&&ff.exitCode===null)ff.kill();await browser.close()}
+ }finally{if(ff&&ff.exitCode===null)ff.kill();audio?.cleanup?.();await browser.close()}
 }
 run().catch(err=>{console.error(err.message);process.exitCode=1})

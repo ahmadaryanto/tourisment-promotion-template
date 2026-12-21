@@ -47,11 +47,11 @@ function atmosphere(s,t,p){
  }
 }
 function caption(s){
- if(!s.title)return;
- const g=c.createLinearGradient(0,0,0,H*.47);g.addColorStop(0,'#110e1b77');g.addColorStop(1,'#110e1b00');
+ if(!s.title&&!s.sub)return;
+ const g=c.createLinearGradient(0,0,0,H*.47);g.addColorStop(0,'#110e1b99');g.addColorStop(1,'#110e1b00');
  c.fillStyle=g;c.fillRect(0,0,W,H*.47);
  c.textAlign='center';c.textBaseline='middle';c.fillStyle='white';c.shadowColor='#04030bea';c.shadowBlur=25;c.shadowOffsetY=5;
- for(const [str,y,size,face,spacing] of [[s.title,s.big?470:520,s.big?176:123,'Georgia, serif',12],[s.sub,s.big?660:638,s.big?60:50,'Arial, sans-serif',6]]){
+ for(const [str,y,size,face,spacing] of [[s.title,s.big?470:520,s.big?176:142,'Georgia, serif',12],[s.sub,s.big?690:663,s.big?80:76,'Arial, sans-serif',6]]){
   if(!str)continue;c.font='bold '+size+'px '+face;c.letterSpacing=spacing+'px';c.fillText(str,CX+(s.tx||0),y+(s.ty||0),W*.86)
  }
 }
@@ -73,7 +73,10 @@ async function frame(s,f,base){
  else if(m==='moonrise')moonrise(o,p);
  else{
   c.drawImage(o.img,0,0,W,H);
-  if(m in wetShots)wet(o,t);
+  if(m in wetShots){
+   const span={droplet:.29,coffee:.78,wave:.42,barrel:.44,shore:.41}[m];
+   wet(o,span ? p*span : t);
+  }
   if(m==='headlights')lights(f-s.a,s.atur?.flashes);
   if(m==='coffeePour'||m==='curryPour')serveFood(o,t,p);
   if(m==='steam'){c.save();noodleSteam(t);c.restore()}
